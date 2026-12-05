@@ -49,7 +49,7 @@ Click to expand.
 
 </details>
 
-<details open>
+<details>
 
 <summary>2025</summary>
 
@@ -65,6 +65,16 @@ Click to expand.
 - [Day 10](2025/day-10) - Setting lights & joltages - Integer Linear Programming
 - [Day 11](2025/day-11) - Counting paths through a network - graphs & dfs
 - [Day 12](2025/day-12) - Insane NP-hard polyomino tiling problem solved with a cheeky and ignorant approach :)
+
+</details>
+
+<details open>
+
+<summary>2026</summary>
+
+- [Day 01](2026/day-01) - Most/least common occurrences
+- [Day 02](2026/day-02) - Distance through colored waypoints
+- [Day 03](2026/day-03) - Counting squares
 
 </details>
 
