@@ -75,6 +75,7 @@ Click to expand.
 - [Day 01](2026/day-01) - Most/least common occurrences
 - [Day 02](2026/day-02) - Distance through colored waypoints
 - [Day 03](2026/day-03) - Counting squares
+- [Day 04](2026/day-04) - Shortest repeating barcode pattern
 
 </details>
 
