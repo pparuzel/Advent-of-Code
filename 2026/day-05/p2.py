@@ -4,7 +4,7 @@ from typing import Callable
 
 type Op = Callable[[int], int]
 
-def parse_operations():
+def parse_operations() -> list[Op]:
     ops: list[Op] = []
     buttons = sys.stdin.read().strip().split(" ")
     for button in buttons:
@@ -12,7 +12,7 @@ def parse_operations():
         if button.startswith("*"):
             ops += [lambda a, b=int(button[1:]): a * b]
         elif button.startswith("/"):
-            ops += [lambda a, b=button: a // int(b[1:])]
+            ops += [lambda a, b=int(button[1:]): a // b]
         elif "->" in button:
             old, new = button.split("->")
             ops += [lambda a, old=old, new=new: int(str(a).replace(old, new))]
@@ -21,12 +21,12 @@ def parse_operations():
         elif button == "bksp":
             ops += [lambda a: int(str(a)[:-1] or 0)]
         else:
-            ops += [lambda a, b=button: a * 10 + int(b)]
+            ops += [lambda a, b=int(button): a * 10 + b]
 
     return ops
 
 
-def solve(ops: list[Op]) -> None:
+def solve(ops: list[Op]) -> int:
     possible = set()
     pending = deque([0])
     while pending:
