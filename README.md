@@ -77,6 +77,7 @@ Click to expand.
 - [Day 03](2026/day-03) - Counting squares
 - [Day 04](2026/day-04) - Shortest repeating barcode pattern
 - [Day 05](2026/day-05) - Buttons on a 4-digit microwave display
+- [Day 06](2026/day-06) - Reconstructing grid coordinates from graph connections
 
 </details>
 
